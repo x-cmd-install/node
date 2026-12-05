@@ -14,19 +14,19 @@ x install node
 
 ## Code insight
 
-Total: **13,318,261** lines of code across **40513** files in the top 5 languages.
+Total: **13,320,047** lines of code across **40517** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Cpp | 2,574,814 | 318,620 | 330,415 | 4161 |
-| CHeader | 2,531,758 | 729,889 | 389,896 | 9987 |
+| Cpp | 2,574,829 | 318,622 | 330,420 | 4161 |
+| CHeader | 2,531,838 | 730,006 | 389,904 | 9987 |
 | AssemblyGAS | 1,963,893 | 14,540 | 306,401 | 878 |
-| Perl | 1,853,135 | 28,727 | 33,604 | 393 |
-| JavaScript | 1,801,591 | 304,199 | 254,019 | 25094 |
+| Perl | 1,853,418 | 28,955 | 33,611 | 393 |
+| JavaScript | 1,801,973 | 304,228 | 254,088 | 25098 |
 
 ## OpenSSF Scorecard
 
-Overall score: **6.2 / 10**
+Overall score: **6.3 / 10**
 
 Lowest-scoring checks:
 
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v24.23.0` (2026-11-30)
-- **Last commit**: 2026-12-02
+- **Last commit**: 2026-12-05
 
 ## Popularity
 
-- **Stars**: 124,186 · **Forks**: 37,936 · **Open issues**: 21,304 · **Contributors**: 3,901
+- **Stars**: 123,564 · **Forks**: 37,950 · **Open issues**: 21,314 · **Contributors**: 3,903
 
 ## Totals (cumulative)
 
-- **Releases**: 538 · **Merged PRs**: 14495 · **Open PRs**: 657 · **Closed issues**: 20664 · **Open issues**: 640 · **Commits**: 49936
+- **Releases**: 538 · **Merged PRs**: 14522 · **Open PRs**: 654 · **Closed issues**: 20670 · **Open issues**: 644 · **Commits**: 49965
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 8 | 277 | 192 | 79 | 111 | 471 |
-| last60d | 2026-10-03 | 18 | 599 | 276 | 162 | 193 | 863 |
-| 90d | 2026-09-03 | 23 | 942 | 337 | 250 | 242 | 1458 |
-| last180d | 2026-06-05 | 39 | 1845 | 502 | 563 | 337 | 2681 |
-| 360d | 2025-12-07 | 67 | 3038 | 590 | 1107 | 392 | 4130 |
-| last720d | 2024-12-12 | 100 | 5037 | 633 | 2380 | 448 | 6891 |
+| 30d | 2026-11-05 | 8 | 279 | 185 | 75 | 104 | 500 |
+| last60d | 2026-10-06 | 18 | 590 | 273 | 159 | 195 | 892 |
+| 90d | 2026-09-06 | 23 | 921 | 333 | 248 | 243 | 1487 |
+| last180d | 2026-06-08 | 39 | 1854 | 503 | 561 | 340 | 2710 |
+| 360d | 2025-12-10 | 67 | 3050 | 591 | 1102 | 396 | 4159 |
+| last720d | 2024-12-15 | 100 | 5056 | 631 | 2376 | 452 | 6894 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for node lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T21:29:33Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T07:34:25Z._
