@@ -1,0 +1,497 @@
+about:
+  description: "Node.js JavaScript runtime ✨🐢🚀✨"
+  license: NOASSERTION
+  homepage: https://nodejs.org
+  head: c3a70ab
+  archived: false
+  latestVersion: "v27.0.0-alpha.0.4.0"
+  latestRelease: "v27.0.0-alpha.0.4.0"
+  latestPrerelease: "v27.0.0-alpha.0.1.0"
+  collectedAt: 2026-12-22T06:33:22Z
+timeline:
+  created: 2014-11-26
+  lastCommit: 2026-12-22
+  lastVersion: 2026-12-17
+  lastRelease: 2026-12-17
+  lastPrerelease: 2026-11-12
+popularity:
+  star: 122661
+  watcher: 3053
+  fork: 37578
+  release: 544
+  contributor: 3931
+  pullRequest: 44368
+  issue: 21423
+language:
+  JavaScript: 25268841
+  C++: 8363127
+  Python: 2565054
+  C: 665505
+  HTML: 163390
+  Shell: 150593
+  Makefile: 67243
+  Batchfile: 53704
+  Nix: 33996
+  Perl: 17532
+  R: 8037
+  Go Template: 2021
+  TypeScript: 1288
+totalBytes: 37360331
+recent:
+  last30d:
+    since: 2026-11-22
+    release: 9
+    mergedPR: 264
+    openPR: 244
+    closedIssue: 72
+    openIssue: 105
+    commit: 488
+  last60d:
+    since: 2026-10-23
+    release: 17
+    mergedPR: 595
+    openPR: 328
+    closedIssue: 179
+    openIssue: 200
+    commit: 986
+  last90d:
+    since: 2026-09-23
+    release: 25
+    mergedPR: 924
+    openPR: 387
+    closedIssue: 273
+    openIssue: 258
+    commit: 1450
+  last180d:
+    since: 2026-06-25
+    release: 39
+    mergedPR: 1907
+    openPR: 550
+    closedIssue: 585
+    openIssue: 336
+    commit: 2897
+  last360d:
+    since: 2025-12-27
+    release: 72
+    mergedPR: 3172
+    openPR: 652
+    closedIssue: 1174
+    openIssue: 389
+    commit: 4456
+  last720d:
+    since: 2025-01-01
+    release: 100
+    mergedPR: 5198
+    openPR: 689
+    closedIssue: 2437
+    openIssue: 448
+    commit: 7192
+total:
+  release: 544
+  mergedPR: 14722
+  openPR: 708
+  closedIssue: 20789
+  openIssue: 634
+  commit: 50343
+---
+path: /home/runner/.x-repo/github.com/nodejs/node
+collectedAt: 2026-12-22T06:36:37Z
+loc:
+  CHeader:
+    code: 2697075
+    comments: 748356
+    blanks: 415058
+    files: 10094
+  Cpp:
+    code: 2665482
+    comments: 342903
+    blanks: 344629
+    files: 4165
+  AssemblyGAS:
+    code: 1966748
+    comments: 14573
+    blanks: 307371
+    files: 881
+  Perl:
+    code: 1854883
+    comments: 28955
+    blanks: 33611
+    files: 393
+  JavaScript:
+    code: 1840888
+    comments: 307319
+    blanks: 257672
+    files: 25489
+  C:
+    code: 1104962
+    comments: 254561
+    blanks: 170680
+    files: 2902
+  Assembly:
+    code: 512375
+    comments: 1864
+    blanks: 91500
+    files: 138
+  Rust:
+    code: 238465
+    comments: 14598
+    blanks: 26474
+    files: 1001
+  Python:
+    code: 162836
+    comments: 18532
+    blanks: 27989
+    files: 648
+  CppHeader:
+    code: 159070
+    comments: 22513
+    blanks: 19230
+    files: 705
+  Json:
+    code: 102028
+    comments: 0
+    blanks: 22
+    files: 834
+  ForgeConfig:
+    code: 68493
+    comments: 71
+    blanks: 13
+    files: 16
+  Html:
+    code: 56796
+    comments: 310
+    blanks: 1665
+    files: 1518
+  ModuleDef:
+    code: 51875
+    comments: 7
+    blanks: 709
+    files: 44
+  Bitbake:
+    code: 37739
+    comments: 3680
+    blanks: 2770
+    files: 203
+  Sh:
+    code: 32673
+    comments: 7878
+    blanks: 5295
+    files: 154
+  CMake:
+    code: 31924
+    comments: 1528
+    blanks: 3135
+    files: 172
+  M4:
+    code: 27817
+    comments: 8093
+    blanks: 3740
+    files: 49
+  Autoconf:
+    code: 25934
+    comments: 5900
+    blanks: 3963
+    files: 208
+  Yaml:
+    code: 20272
+    comments: 397
+    blanks: 447
+    files: 283
+  TypeScript:
+    code: 18929
+    comments: 2120
+    blanks: 2431
+    files: 250
+  Toml:
+    code: 5147
+    comments: 537
+    blanks: 774
+    files: 67
+  ReStructuredText:
+    code: 4481
+    comments: 0
+    blanks: 2356
+    files: 40
+  Makefile:
+    code: 3557
+    comments: 481
+    blanks: 747
+    files: 15
+  Css:
+    code: 2241
+    comments: 7
+    blanks: 449
+    files: 19
+  Batch:
+    code: 1668
+    comments: 59
+    blanks: 216
+    files: 39
+  ReScript:
+    code: 890
+    comments: 0
+    blanks: 0
+    files: 2
+  Automake:
+    code: 851
+    comments: 169
+    blanks: 150
+    files: 13
+  Nix:
+    code: 818
+    comments: 208
+    blanks: 62
+    files: 13
+  FortranModern:
+    code: 769
+    comments: 140
+    blanks: 86
+    files: 2
+  Prolog:
+    code: 625
+    comments: 0
+    blanks: 0
+    files: 1
+  WebAssembly:
+    code: 531
+    comments: 24
+    blanks: 29
+    files: 31
+  Fstar:
+    code: 458
+    comments: 0
+    blanks: 0
+    files: 2
+  R:
+    code: 393
+    comments: 54
+    blanks: 65
+    files: 6
+  PowerShell:
+    code: 386
+    comments: 72
+    blanks: 34
+    files: 16
+  Scheme:
+    code: 222
+    comments: 51
+    blanks: 13
+    files: 1
+  VisualStudioProject:
+    code: 189
+    comments: 0
+    blanks: 0
+    files: 1
+  CSharp:
+    code: 186
+    comments: 9
+    blanks: 55
+    files: 1
+  VimScript:
+    code: 183
+    comments: 13
+    blanks: 7
+    files: 3
+  Bash:
+    code: 165
+    comments: 43
+    blanks: 46
+    files: 8
+  Asn1:
+    code: 158
+    comments: 150
+    blanks: 81
+    files: 11
+  Svg:
+    code: 152
+    comments: 1
+    blanks: 1
+    files: 3
+  Xml:
+    code: 49
+    comments: 0
+    blanks: 0
+    files: 10
+  ObjectiveCpp:
+    code: 48
+    comments: 0
+    blanks: 9
+    files: 2
+  VisualStudioSolution:
+    code: 43
+    comments: 0
+    blanks: 0
+    files: 1
+  Dockerfile:
+    code: 41
+    comments: 2
+    blanks: 11
+    files: 3
+  CoffeeScript:
+    code: 28
+    comments: 20
+    blanks: 15
+    files: 2
+  Meson:
+    code: 26
+    comments: 2
+    blanks: 9
+    files: 1
+  Fish:
+    code: 21
+    comments: 14
+    blanks: 5
+    files: 1
+  MsBuild:
+    code: 20
+    comments: 3
+    blanks: 0
+    files: 2
+  Ruby:
+    code: 17
+    comments: 8
+    blanks: 5
+    files: 1
+  XSL:
+    code: 14
+    comments: 0
+    blanks: 2
+    files: 2
+  Ini:
+    code: 13
+    comments: 1
+    blanks: 5
+    files: 1
+  Jsx:
+    code: 11
+    comments: 0
+    blanks: 1
+    files: 1
+  LinkerScript:
+    code: 7
+    comments: 5
+    blanks: 1
+    files: 1
+  Elisp:
+    code: 2
+    comments: 0
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 314164
+    blanks: 85537
+    files: 861
+  Text:
+    code: 0
+    comments: 226858
+    blanks: 9894
+    files: 1637
+total:
+  code: 13772387
+  comments: 2370294
+  blanks: 1838529
+  files: 52968
+---
+date: "2026-12-22T04:43:45Z"
+repo:
+  name: github.com/nodejs/node
+  commit: c3a70ab0ab6666d1e1dd30f5a695a43eea0caa6c
+scorecard:
+  version: v5.7.0
+  commit: d7552fb3cdc05e9f6426177d3328887304fce554
+score: 7.6
+checks:
+  - name: Pinned-Dependencies
+    score: -1
+    reason: no dependencies found
+    details: null
+  - name: Maintained
+    score: 10
+    reason: 30 commit(s) and 5 issue activity found in the last 90 days -- score normalized to 10
+    details: null
+  - name: Code-Review
+    score: 5
+    reason: Found 15/30 approved changesets -- score normalized to 5
+    details: null
+  - name: Token-Permissions
+    score: -1
+    reason: No tokens found
+    details: null
+  - name: Binary-Artifacts
+    score: 10
+    reason: no binaries found in the repo
+    details: null
+  - name: Packaging
+    score: -1
+    reason: packaging workflow not detected
+    details:
+      - 'Warn: no GitHub/GitLab publishing workflow detected.'
+  - name: Dangerous-Workflow
+    score: -1
+    reason: no workflows found
+    details: null
+  - name: CII-Best-Practices
+    score: 5
+    reason: 'badge detected: Passing'
+    details: null
+  - name: Vulnerabilities
+    score: 10
+    reason: 0 existing vulnerabilities detected
+    details: null
+  - name: Dependency-Update-Tool
+    score: 10
+    reason: update tool detected
+    details:
+      - 'Info: detected update tool: Dependabot: :0'
+  - name: SAST
+    score: 0
+    reason: SAST tool is not run on all commits -- score normalized to 0
+    details:
+      - 'Warn: 0 commits out of 15 are checked with a SAST tool'
+  - name: License
+    score: 9
+    reason: license file detected
+    details:
+      - 'Info: project has a license file: LICENSE:0'
+      - 'Warn: project license file does not contain an FSF or OSI license.'
+  - name: Fuzzing
+    score: 10
+    reason: project is fuzzed
+    details:
+      - 'Info: OSSFuzz integration found'
+  - name: Signed-Releases
+    score: -1
+    reason: no releases found
+    details: null
+  - name: Security-Policy
+    score: 10
+    reason: security policy file detected
+    details:
+      - 'Info: security policy file detected: github.com/nodejs/.github/SECURITY.md:1'
+      - 'Info: Found linked content: github.com/nodejs/.github/SECURITY.md:1'
+      - 'Info: Found disclosure, vulnerability, and/or timelines in security policy: github.com/nodejs/.github/SECURITY.md:1'
+      - 'Info: Found text in security policy: github.com/nodejs/.github/SECURITY.md:1'
+  - name: Branch-Protection
+    score: 1
+    reason: branch protection is not maximal on development and all release branches
+    details:
+      - 'Info: ''allow deletion'' disabled on branch ''main'''
+      - 'Warn: ''force pushes'' enabled on branch ''main'''
+      - 'Warn: ''branch protection settings apply to administrators'' is disabled on branch ''main'''
+      - 'Warn: ''stale review dismissal'' is disabled on branch ''main'''
+      - 'Warn: required approving review count is 1 on branch ''main'''
+      - 'Warn: codeowners review is not required on branch ''main'''
+      - 'Info: ''last push approval'' is required to merge on branch ''main'''
+      - 'Warn: no status checks found to merge onto branch ''main'''
+      - 'Info: PRs are required in order to make changes on branch ''main'''
+  - name: CI-Tests
+    score: 10
+    reason: 15 out of 15 merged PRs checked by a CI test -- score normalized to 10
+    details: null
+  - name: Contributors
+    score: 10
+    reason: project has 113 contributing companies or organizations
+    details:
+      - 'Info: found contributions from: CasparCG, CloudNativeJS, DataDog, ES-Community, GitHub-Stars, GonzagaAccess, Jasig, Level, LyraSearch, NodeRedis, NodeSummit, RuntimeTools, TrainingPlay, WebAssembly, WinterTC55, X-Profiler, activitystreams, ada-url, adonisjs, auth0, bloomberg, browserify, cheminfo, cheminfo-js, cloudflare, datadog, denoland, digitalocean, drogue-iot, ender-js, fastify, filecoin-project, flarelabs-net, fm-venues, getsentry, ggml-org, github-beta, gypified, h3js, huggingface, ibm, ibm-foundation, image-js, ipfs, ipld, istanbuljs, js-js, jstat, libuv, linuxfoundationorg, maia-tool, malijs, minibuf, mljs, mongodb, mqttjs, multiformats, netty, node-forward, node-inspector, nodejs, nodejs-private, nodeshift, nodesource, nujs, nxtedition, oauth-wg, open-telemetry, openid, openjs-foundation, ossf, paketo-buildpacks, paketo-community, peerlinks, pinojs, piscinajs, pkgjs, platformatic, pnpm, polyhack, primus, propelml, red hat, redhat-developer, relevantfruit, reportico, require.io, requireio, rh-ai-quickstart, sagemath, sclorg, signalapp, simdutf, socket, strongloop, strongloop-community, strongloop-forks, taphub, tapjs, tc39, tc39-transfer, tu wien, ucsf-ckm, unshiftio, upringjs, w3c, wasm-signatures, web-platform-tests, websockets, x-clients, xai-org, zakodium, zakodium-oss'
+---
